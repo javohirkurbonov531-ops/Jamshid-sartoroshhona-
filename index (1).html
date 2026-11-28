@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Jamshid Sartaroshxonasi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Onest:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#eef2f4;--sf:#fff;--tx:#11171c;--mu:#58636d;--ln:#d3dce2;--rd:#d12a41;--tl:#0b8fa3;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1013;--sf:#161b20;--tx:#f1f4f6;--mu:#94a1ab;--ln:#2b343b;--rd:#ff4d63;--tl:#3cc7d8}}
+:root[data-theme="dark"]{--bg:#0d1013;--sf:#161b20;--tx:#f1f4f6;--mu:#94a1ab;--ln:#2b343b;--rd:#ff4d63;--tl:#3cc7d8}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.55 Onest,system-ui,sans-serif;padding-bottom:84px}
+.w{max-width:620px;margin:0 auto;padding:0 18px}
+.pole{height:14px;background:repeating-linear-gradient(135deg,var(--rd) 0 14px,#fff 14px 28px,var(--tl) 28px 42px,#fff 42px 56px);background-size:79px 100%;animation:pole 3s linear infinite}
+@keyframes pole{to{background-position:79px 0}}
+@media (prefers-reduced-motion:reduce){.pole{animation:none}}
+.hero{padding:34px 0 26px}
+.hero small{display:block;color:var(--mu);font-size:15px;margin-bottom:10px}
+h1{font:800 clamp(34px,11vw,56px)/.98 Unbounded,Onest,sans-serif;margin:0;letter-spacing:-1px}
+h1 span{display:block;font-weight:600;font-size:.42em;letter-spacing:2px;color:var(--tl);margin-top:12px}
+.stat{display:flex;align-items:center;gap:16px;margin-top:26px;padding:16px 18px;background:var(--sf);border:1px solid var(--ln);border-radius:20px}
+.stat b{font:800 54px/1 Unbounded,sans-serif;color:var(--rd);min-width:56px;text-align:center}
+.stat p{margin:0;color:var(--mu);line-height:1.35}
+.stat p strong{display:block;color:var(--tx);font-size:18px}
+h2{font:600 19px/1.2 Unbounded,Onest,sans-serif;margin:38px 0 14px}
+.t{display:flex;align-items:stretch;background:var(--sf);border:1px solid var(--ln);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.t .n{flex:none;width:68px;display:grid;place-items:center;font:800 28px Unbounded,sans-serif;color:var(--on);background:var(--tl);border-right:2px dashed var(--bg)}
+.t.first .n{background:var(--rd)}
+.t .i{flex:1;min-width:0;padding:12px 14px}
+.t .i b{display:block;font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.t .i small{color:var(--mu)}
+.t .tag{color:var(--rd);font-weight:700;font-size:13px}
+.t.me{box-shadow:0 0 0 2px var(--tl)}
+.x{align-self:center;margin-right:12px;background:none;border:1px solid var(--ln);color:var(--rd);border-radius:10px;padding:8px 12px;font:500 14px Onest,sans-serif;cursor:pointer}
+.msg{color:var(--mu);padding:18px 4px}
+.form{background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:18px}
+label{display:block;font-weight:500;margin:0 0 6px}
+input,select{width:100%;height:52px;padding:0 14px;margin-bottom:14px;border-radius:12px;border:1.5px solid var(--ln);background:var(--bg);color:var(--tx);font:400 16px Onest,sans-serif}
+input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--tl);outline-offset:2px}
+.b{display:flex;align-items:center;justify-content:center;gap:8px;height:54px;width:100%;border:0;border-radius:14px;background:var(--rd);color:#fff;font:700 17px Onest,sans-serif;text-decoration:none;cursor:pointer}
+.b.s{background:var(--sf);color:var(--tx);border:1.5px solid var(--ln)}
+.b:disabled{opacity:.6}
+.pl{background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:6px 18px}
+.p{display:flex;align-items:baseline;gap:8px;padding:14px 0;border-bottom:1px solid var(--ln)}
+.p:last-child{border:0}
+.p .a{min-width:0}
+.p .a small{display:block;color:var(--mu);font-size:14px;line-height:1.3}
+.p i{flex:1;border-bottom:2px dotted var(--ln);transform:translateY(-4px);min-width:14px}
+.p .v{font:600 15px Unbounded,sans-serif;color:var(--rd);white-space:nowrap}
+.p .v.w2{font:500 13px Onest,sans-serif;text-align:right;white-space:normal;max-width:96px}
+.note{color:var(--mu);font-size:14px;margin:10px 4px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--ln);z-index:5}
+.bar div{max-width:620px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.bar .b{height:48px;font-size:15px;border-radius:12px}
+.bar .b.c{background:var(--tl);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .bar .b.c,:root:not([data-theme="light"]) .t .n{color:#06222a}}
+:root[data-theme="dark"] .bar .b.c,:root[data-theme="dark"] .t .n{color:#06222a}
+:root:not([data-theme="light"]) .t.first .n{color:#2a0006}
+.pill{display:inline-block;margin-top:18px;padding:6px 14px;border-radius:99px;font-weight:700;font-size:14px;border:1.5px solid var(--ln);background:var(--sf)}
+.pill.o{color:var(--tl);border-color:var(--tl)}.pill.c{color:var(--rd);border-color:var(--rd)}
+.x.ok{color:var(--tl);border-color:var(--tl)}
+.t .i small{display:block}.i .x{display:inline-block;margin:10px 8px 0 0}.p .v{font-size:14px;text-align:right}
+footer{padding:30px 0 10px;color:var(--mu);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="pole"></div>
+<div class="w">
+<header class="hero">
+<small>Xush kelibsiz! / Добро пожаловать!</small>
+<h1>JAMSHID<span>SARTAROSHXONASI</span></h1>
+<div id="shop" class="pill" style="display:none"></div><div class="stat"><b id="num">–</b><p><strong id="st">Navbat yuklanmoqda</strong><span id="st2">Очередь загружается</span></p></div>
+</header>
+
+<div id="admin" style="display:none"><h2>Admin panel</h2><div class="form"><div style="display:flex;gap:8px;margin-bottom:14px"><button class="b s" id="tg" style="flex:1">Yopish / Закрыть</button><button class="b s" id="ac" style="flex:1;color:var(--rd)">Tozalash / Очистить</button></div><label for="an">Kelgan mijoz qo‘shish / Добавить клиента</label><input id="an" maxlength="30"><button class="b" id="aadd">Qo‘shish / Добавить</button></div><div id="ownerPay" style="display:none;margin-top:14px"><div class="form"><label for="cin">Karta raqami (16 xona)</label><input id="cin" inputmode="numeric" maxlength="19"><label for="chn">Karta egasi</label><input id="chn" maxlength="40"><button class="b" id="csv">Saqlash / Сохранить</button></div></div><p class="note">«✓ Tayyor» mijozni navbatdan olib tashlaydi.</p><button class="x" id="lo">Chiqish / Выйти</button></div>
+<h2>Jonli navbat / Очередь</h2>
+<div id="list"><div class="msg">Yuklanmoqda… / Загрузка…</div></div>
+
+<div id="join" style="display:none">
+<h2>Navbat olish / Взять очередь</h2>
+<div class="form">
+<label for="nm">Ismingiz / Ваше имя</label>
+<input id="nm" maxlength="30" autocomplete="given-name">
+<label for="sv">Xizmat / Услуга</label>
+<select id="sv">
+<option>Zamonaviy soch olish / Современная стрижка</option>
+<option>Soch kesish / Простая стрижка</option>
+<option>Yuvish + soch kesish / Помыть и стричь</option>
+<option>Soqol / Борода</option>
+<option>Okantovka / Окантовка</option>
+<option>Bolalar sochi / Детская стрижка</option>
+<option>Chistka / Чистка лица</option>
+<option>Boshqa / Другое</option>
+</select>
+<button class="b" id="go">Navbatga yozilish / Записаться</button>
+</div></div>
+
+<h2>Narxlar / Цены</h2>
+<div class="pl">
+<div class="p"><div class="a">Zamonaviy soch olish<small>Современная стрижка по фото и видео · kattalar / bolalar</small></div><i></i><span class="v">100.000 /<br>80.000</span></div>
+<div class="p"><div class="a">Soch kesish (oddiy)<small>Стрижка простая</small></div><i></i><span class="v">50.000</span></div>
+<div class="p"><div class="a">1 marta yuvish + kesish<small>1 раз помыть и стричь</small></div><i></i><span class="v">60.000</span></div>
+<div class="p"><div class="a">2 marta yuvish + kesish<small>2 раза помыть и стричь</small></div><i></i><span class="v">70.000</span></div>
+<div class="p"><div class="a">Soqol olish / shakl berish<small>Побрить бороду / Оформление</small></div><i></i><span class="v">30.000</span></div>
+<div class="p"><div class="a">Okantovka<small>Chetlarini tekislash · Окантовка</small></div><i></i><span class="v">30.000</span></div>
+<div class="p"><div class="a">Bolalar sochini kesish<small>Стрижка детей</small></div><i></i><span class="v">40.000</span></div>
+<div class="p"><div class="a">Yuzni tozalash (Chistka)<small>Чистка лица</small></div><i></i><span class="v">50.000</span></div>
+<div class="p"><div class="a">Keratin, piling, zalonka<small>Кератин, пилинг, заломы, прочее</small></div><i></i><span class="v w2">Kelishilgan narxda</span></div>
+</div>
+<p class="note">Narxlar so‘mda / Цены в сумах</p>
+
+<div id="pay" style="display:none"><h2>To‘lov / Оплата</h2><div class="form"><label>Karta raqami / Номер карты</label><div id="cardn" style="font:600 22px Unbounded,sans-serif;letter-spacing:1px;margin-bottom:4px;word-break:break-all"></div><div id="cardh" class="note" style="margin:0 0 14px"></div><button class="b" id="cp">Nusxa olish / Копировать</button><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px"><a class="b s" href="https://payme.uz" target="_blank" rel="noopener">Payme</a><a class="b s" href="https://click.uz" target="_blank" rel="noopener">Click</a></div><label for="shot" style="margin-top:14px">To‘lov skrini / Скрин чека</label><input id="shot" type="file" accept="image/*" style="height:auto;padding:12px"><button class="b" id="chk">Tekshirish / Проверить</button><div id="chr" class="note" style="margin:10px 0 0"></div><p class="note" style="font-weight:700;color:var(--tx)">Izohga kodni yozing / Код в комментарий: <span id="paycode"></span></p><p class="note">To‘lov tasdiqlangach karta yashiriladi. Kartani nusxalab, Payme yoki Click ilovasida o‘tkazing. / Скопируйте карту и переведите через Payme или Click.</p></div></div>
+<h2>Manzil / Адрес</h2>
+<a class="b s" href="https://www.google.com/maps/search/?api=1&query=Jamshid+sartaroshxonasi" target="_blank" rel="noopener">📍 Google Maps’da ochish / Открыть карту</a>
+
+<footer>Navbat olishni unutmang! / Не забудьте взять очередь!<br><button class="x" id="lgb" style="margin:14px 0 0">🔐 Admin</button></footer>
+<div id="lg" class="form" style="display:none;margin-top:10px"><label for="lu">Login</label><input id="lu" autocomplete="username" autocapitalize="none"><label for="lp">Parol / Пароль</label><input id="lp" type="password" autocomplete="current-password"><div id="le" class="note" style="color:var(--rd);margin:0 0 10px"></div><button class="b" id="li">Kirish / Войти</button></div>
+</div>
+
+<div class="bar"><div>
+<a class="b c" href="tel:+998944188998">📞 Qo‘ng‘iroq</a>
+<a class="b s" href="https://www.google.com/maps/search/?api=1&query=Jamshid+sartaroshxonasi" target="_blank" rel="noopener">📍 Xarita</a>
+<a class="b" href="#join" id="cta">Navbat</a>
+</div></div>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var mine=[];try{mine=JSON.parse(localStorage.getItem('jq')||'[]')}catch(e){}
+function save(){try{localStorage.setItem('jq',JSON.stringify(mine))}catch(e){}}
+var col=null,items=[],owner=false;
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function render(){
+var L=$('list');L.textContent='';var mu=items.filter(function(it){return mine.indexOf(it.id)>-1&&!it.paid});myUnpaid=mu.length?mu[0]:null;paintPay();
+$('num').textContent=items.length;
+$('st').textContent=items.length?'Navbatda '+items.length+' kishi':'Navbat bo‘sh';
+$('st2').textContent=items.length?'В очереди: '+items.length:'Очередь пуста — приходите!';
+if(!items.length){L.appendChild(el('div','msg','Hozircha hech kim yo‘q. Birinchi bo‘ling! / Пока никого нет.'))}
+items.forEach(function(it,i){
+var m=mine.indexOf(it.id)>-1;
+var t=el('div','t'+(i===0?' first':'')+(m?' me':''));
+t.appendChild(el('div','n',i+1));
+var d=el('div','i');
+var b=el('b',null,it.name+(m?' (siz / вы)':''));d.appendChild(b);
+d.appendChild(el('small',null,it.service));if(m||owner){d.appendChild(el('small','tag',(it.paid?(it.auto?'🤖 Avto-tasdiq':'✅ To‘landi'):'💳 To‘lanmagan')+(it.code?' · kod '+it.code:'')))}t.appendChild(d);
+if(i===0){}
+if(owner&&it.paid&&it.auto){var sx2=el('button','x','✖ Soxta');sx2.onclick=function(){col.doc(it.id).update({paid:false,auto:false}).catch(function(){})};d.appendChild(sx2)}if(owner&&!it.paid){var pd=el('button','x ok','💳 To‘landi');pd.onclick=function(){col.doc(it.id).update({paid:true}).catch(function(){})};d.appendChild(pd)}if(owner){var ok=el('button','x ok','✓ Tayyor');ok.onclick=function(){col.doc(it.id).delete().catch(function(){})};d.appendChild(ok)}else if(m){var x=el('button','x','Bekor');x.onclick=function(){col.doc(it.id).delete().catch(function(){})};d.appendChild(x)}
+L.appendChild(t)})}
+function fail(){$('list').textContent='';$('list').appendChild(el('div','msg','Navbat hozir mavjud emas. Qo‘ng‘iroq qiling: 94 418-89-98 / Очередь недоступна, позвоните.'));$('st').textContent='Qo‘ng‘iroq qiling';$('st2').textContent='Позвоните: 94 418-89-98'}
+var t=setTimeout(function(){if(!col)fail()},10000);
+if(window.claude&&claude.use){
+claude.use('user').then(function(u){if(u&&u.isOwner)return u.isOwner().then(function(v){acct=!!v;paintOwner()})}).catch(function(){});
+claude.use('db').then(function(db){
+clearTimeout(t);if(!db){fail();return}
+col=db.collection('queue');$('join').style.display='block';
+var shopOpen=true;
+function paintShop(){var p=$('shop');p.style.display='inline-block';p.textContent=shopOpen?'🟢 Ochiq / Открыто':'🔴 Yopiq / Закрыто';p.className='pill '+(shopOpen?'o':'c');$('tg').textContent=shopOpen?'Yopish / Закрыть':'Ochish / Открыть'}
+paintShop();
+db.doc('settings/shop').onSnapshot(function(s){var v=s.exists?(s.data()||{}):{};shopOpen=v.open!==false;paintShop()},function(){});
+db.doc('pay/card').onSnapshot(function(s){var v=s.exists?(s.data()||{}):{};var d=String(v.num||'').replace(/\D/g,'');if(d.length===16){$('cardn').textContent=d.replace(/(\d{4})(?=\d)/g,'$1 ');$('cardh').textContent=String(v.name||'');cardOk=true;paintPay();$('cin').value=d.replace(/(\d{4})(?=\d)/g,'$1 ');$('chn').value=String(v.name||'')}else{cardOk=false;paintPay()}},function(){});
+$('csv').onclick=function(){var d=$('cin').value.replace(/\D/g,'');if(d.length!==16){$('cin').focus();alert('16 xona kerak / Нужно 16 цифр');return}db.doc('pay/card').set({num:d,name:$('chn').value.trim().slice(0,40)}).catch(function(){alert('Faqat sayt egasi saqlay oladi / Только владелец сайта')})};
+$('chk').onclick=function(){
+var f=$('shot').files[0],r=$('chr'),b=this;
+if(!myUnpaid)return;
+if(!f){r.textContent='Skrinni tanlang / Выберите скрин';return}
+claude.use('sample').then(function(sm){
+if(!sm){r.textContent='Avto-tekshiruv hozir mavjud emas. Skrinni sartaroshga ko‘rsating. / Покажите скрин мастеру.';return}
+b.disabled=true;r.textContent='Tekshirilmoqda… / Проверка…';
+var cur=myUnpaid,n=new Date(),today=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2);
+var p='Bu bank, Payme yoki Click o‘tkazma cheki skrini. Faqat JSON qaytar: {"is_receipt":bool,"success":bool,"card_last4":"","amount":number,"comment":"","date":"YYYY-MM-DD","tx_id":"","edited":bool}. success: o‘tkazma muvaffaqiyatli. edited: skrin tahrirlangan yoki soxta ko‘rinsa (shrift, tekislanish, piksel farqlari). Bugungi sana: '+today+'.';
+return sm.json(p,{images:[f],modelTier:'default',cache:false}).then(function(j){
+var min=minPrice(cur.service),amt=Number(j.amount)||0;
+var why=!j.is_receipt?'Bu chek emas':!j.success?'To‘lov muvaffaqiyatsiz':String(j.card_last4)!=='1810'?'Karta noto‘g‘ri':String(j.comment).indexOf(cur.code)<0?'Izohda kod yo‘q':amt<min?'Summa yetarli emas':j.date!==today?'Sana bugungi emas':j.edited?'Skrin shubhali':!j.tx_id?'Tranzaksiya raqami yo‘q':'';
+if(why){r.textContent='❌ '+why+'. / Отклонено.';return}
+var tid='t'+String(j.tx_id).replace(/[^A-Za-z0-9]/g,'').slice(0,60);
+return db.doc('tx/'+tid).get().then(function(s){
+if(s.exists){r.textContent='❌ Bu chek ishlatilgan / Чек уже использован';return}
+return db.doc('tx/'+tid).set({e:cur.id,ts:Date.now()}).then(function(){return col.doc(cur.id).update({paid:true,auto:true})}).then(function(){r.textContent='✅ To‘lov qabul qilindi / Оплата принята';$('shot').value=''})})
+})}).catch(function(){r.textContent='Xatolik, qayta urinib ko‘ring / Ошибка'}).then(function(){b.disabled=false})};
+$('cp').onclick=function(){var b=this,d=$('cardn').textContent.replace(/\s/g,'');try{navigator.clipboard.writeText(d).then(function(){b.textContent='Nusxalandi ✓'}).catch(function(){b.textContent=d})}catch(e){b.textContent=d}};
+$('tg').onclick=function(){db.doc('settings/shop').set({open:!shopOpen}).catch(function(){})};
+$('ac').onclick=function(){if(confirm('Hamma navbatni tozalash? / Очистить всю очередь?'))items.forEach(function(it){col.doc(it.id).delete().catch(function(){})})};
+$('aadd').onclick=function(){var n=$('an').value.trim();if(!n)return;col.add({name:n.slice(0,30),service:'Kelgan mijoz / Пришёл лично',ts:Date.now(),paid:true,code:''}).then(function(){$('an').value=''}).catch(function(){})};
+col.orderBy('ts','asc').onSnapshot(function(s){
+items=s.docs.map(function(d){var v=d.data()||{};return{id:d.id,name:String(v.name||''),service:String(v.service||''),ts:v.ts||0,paid:v.paid===true,auto:v.auto===true,code:String(v.code||'')}});
+mine=mine.filter(function(id){return items.some(function(i){return i.id===id})});save();render()
+},fail)}).catch(fail)}else fail();
+var myUnpaid=null,cardOk=false;function paintPay(){$('pay').style.display=(cardOk&&myUnpaid)?'block':'none';$('paycode').textContent=myUnpaid&&myUnpaid.code?myUnpaid.code:''}
+function minPrice(s){return /Zamonaviy/.test(s)?80000:/Yuvish/.test(s)?60000:/Soch kesish|Chistka/.test(s)?50000:/Bolalar/.test(s)?40000:/Soqol|Okantovka/.test(s)?30000:1000}
+var acct=false;function paintOwner(){$('ownerPay').style.display=(owner&&acct)?'block':'none'}
+var H='78fd788d62a8357d58e8e98862ad1c869a28d4307698e8552baac2231df7eff3';
+function setAdmin(on){owner=on;$('admin').style.display=on?'block':'none';$('lg').style.display='none';$('lgb').style.display=on?'none':'';paintOwner();try{on?sessionStorage.setItem('adm','1'):sessionStorage.removeItem('adm')}catch(e){}render();if(on)window.scrollTo({top:0,behavior:'smooth'})}
+try{if(sessionStorage.getItem('adm')==='1')setAdmin(true)}catch(e){}
+$('lgb').onclick=function(){$('lg').style.display='block';$('lu').focus();$('lg').scrollIntoView({behavior:'smooth'})};
+$('lo').onclick=function(){setAdmin(false)};
+$('li').onclick=function(){
+var s=$('lu').value.trim().toLowerCase()+':'+$('lp').value;
+crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)).then(function(b){
+var h=Array.from(new Uint8Array(b)).map(function(x){return ('0'+x.toString(16)).slice(-2)}).join('');
+if(h===H){$('le').textContent='';$('lp').value='';setAdmin(true)}else{$('le').textContent='Login yoki parol noto‘g‘ri / Неверный логин или пароль'}
+}).catch(function(){$('le').textContent='Xatolik / Ошибка'})};
+$('go').onclick=function(){
+var n=$('nm').value.trim();
+if(!n||!col){$('nm').focus();return}
+var b=this;b.disabled=true;
+col.add({name:n.slice(0,30),service:$('sv').value,ts:Date.now(),paid:false,code:String(1000+Math.floor(Math.random()*9000))}).then(function(r){
+mine.push(r.id);save();$('nm').value='';b.disabled=false;window.scrollTo({top:0,behavior:'smooth'})
+}).catch(function(){b.disabled=false;alert('Xatolik / Ошибка')})};
+})();
+</script>
+</body>
+</html>
